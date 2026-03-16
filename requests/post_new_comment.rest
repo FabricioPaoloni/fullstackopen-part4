@@ -1,0 +1,8 @@
+#id for blog number 1 
+
+POST http://localhost:3003/api/blogs/67d0d81fd0351d09895b84a4/comments 
+Content-Type: application/json
+
+'Testing new comments!'
+
+#add a new comment
